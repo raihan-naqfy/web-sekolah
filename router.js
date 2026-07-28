@@ -1,6 +1,7 @@
 import { HomePage } from "./pages/HomePage.js";
 import { AboutPage } from "./pages/AboutPage.js";
 import { KontakPage } from "./pages/KontakPage.js";
+import { Navbar } from "./pages/Navbar.js";
 // "Daftar rute": pemetaan dari path ke class Page yang sesuai
 export const routes = {
 "/home": HomePage,

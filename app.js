@@ -1,4 +1,8 @@
-import { Navbar } from "./components/Navbar.js";
-// Coba render Navbar saja dulu, anggap halaman yang aktif adalah "home"
-const navbar = new Navbar({ activePage: "home" }).render();
-document.getElementById("app").innerHTML = navbar;
+import { router } from "./router.js";
+const namasekolah = "SMK YADIKA SOREANG" ;
+
+// Jalankan router setiap kali hash di URL berubah (user klik menu)
+window.addEventListener("hashchange", router);
+
+// Jalankan router pertama kali saat halaman pertama dibuka
+window.addEventListener("DOMContentLoaded", router);

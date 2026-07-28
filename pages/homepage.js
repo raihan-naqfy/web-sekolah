@@ -1,6 +1,7 @@
 import { Component } from "../components/Component.js";
 import { Navbar } from "../components/Navbar.js";
 import { Footer } from "../components/Footer.js";
+
 export class HomePage extends Component {
 render() {
 const navbar = new Navbar({ activePage: "home" }).render();
